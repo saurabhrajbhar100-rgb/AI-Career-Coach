@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Career Coach</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* Dark mode button top-right */
+    .dark-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<button onclick="startListening()">🎤 Speak Skills</button>
+<button class="dark-btn" onclick="toggleMode()">🌙</button>
+<button onclick="generate()">Get Result</button>
+<button onclick="downloadPortfolio()">⬇ Download Portfolio</button>
+
+<div class="container">
+  <h1>🚀 AI Career Coach</h1>
+
+  <input type="text" id="photo" placeholder="Enter photo URL">
+  <input type="text" id="name" placeholder="Enter your name">
+  <input type="text" id="skills" placeholder="Enter your skills (HTML, Java)">
+
+  <button onclick="generate()">Get Result</button>
+<div id="loader" style="display:none;">
+  <p>🤖 AI is thinking...</p>
+</div>
+  <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
